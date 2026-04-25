@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Curso JavaScript Avanzado</title>
+    <script type="module" src="./main.js"></script>
+</head>
+<body>
+    <h2>Tarjeta</h2>
+    <canarias-dlopez-tarjeta descripcion="Producto 1" precio="10" icono="pizza"></canarias-dlopez-tarjeta>
+    <canarias-dlopez-tarjeta descripcion="Producto 2" precio="20" icono="burger"></canarias-dlopez-tarjeta>
+    <canarias-dlopez-tarjeta descripcion="Producto 3" precio="30" icono="pollo"></canarias-dlopez-tarjeta>
+
+    <h2>Diálogos posicionados con botones de fudie</h2>
+
+    <canarias-dlopez-boton variant="primary" etiqueta="Dialog Centrado ( Boton Primary)" dialogoasociado-id="dialog1"></canarias-dlopez-boton>
+    <canarias-dlopez-boton variant="secondary" etiqueta="Dialog arriba izquierda (Boton Secondary)" dialogoasociado-id="dialog2"></canarias-dlopez-boton>
+    <canarias-dlopez-boton variant="danger" etiqueta="Dialog abajo derecha (Boton Danger)" dialogoasociado-id="dialog3"></canarias-dlopez-boton>
+
+    <canarias-dlopez-dialog
+      id="dialog1"
+      posision="center center"
+      titulo="Dialog Centrado"
+      contenido="Este es un Dialog en el centro de la pantalla">
+    </canarias-dlopez-dialog>
+
+    <canarias-dlopez-dialog
+      id="dialog2"
+      posision="top start"
+      titulo="Dialog Arriba Izquierda"
+      contenido="Este Dialog está en la esquina superior izquierda">
+    </canarias-dlopez-dialog>
+
+    <canarias-dlopez-dialog
+      id="dialog3"
+      posision="bottom end"
+      titulo="Dialog Abajo Derecha"
+      contenido="Este Dialog está en la esquina inferior derecha">
+    </canarias-dlopez-dialog>
+
+    <h2>Selección Multiple</h2>
+    <canarias-dlopez-checkbox count="6"></canarias-dlopez-checkbox>
+    <canarias-dlopez-checkbox count="3"></canarias-dlopez-checkbox>
+
+    
+</body>
+</html>
